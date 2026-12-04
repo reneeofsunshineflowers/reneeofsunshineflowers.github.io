@@ -239,3 +239,5 @@ h1, h2, h3 { font-family: var(--display); color: var(--butter); margin: 0; line-
   .finished-item { flex-basis: calc((100% - 12px) / 2); border-radius: 18px; }
   .finished-item figcaption { font-size: 15px; padding: 10px 12px; }
 }
+.finished-item figcaption span { display: block; margin-top: 4px; font-family: var(--body); font-weight: 400; font-size: 14.5px; line-height: 1.4; }
+@media (max-width: 680px) { .finished-item figcaption span { font-size: 13px; } }
